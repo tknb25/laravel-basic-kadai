@@ -39,6 +39,6 @@ class PostController extends Controller
         $post->save();
 
         // リダイレクトさせる
-        return redirect("/posts/{$post->id}");
+        return redirect("/posts");
     }
 }
